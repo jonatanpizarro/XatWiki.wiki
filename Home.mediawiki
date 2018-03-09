@@ -8,15 +8,15 @@
 ! valor (exemple)
 ! comentari
 |-
-| canal
-| string
-| canal de xat al què volem enviar el missatge
+| id_grup
+| integer
+| Grup al que volem enviar el missatge
 |-
-| nick
-| string
-| nom del remitent
+| id_usario
+| integer
+| Id del usuari remitent
 |-
-| missatge
+| mensaje
 | string
 | cos dels missatge a enviar
 |-
@@ -35,7 +35,7 @@
 | canal de xat al què hem volgut enviar el missatge
 |-
 | status
-| true/false
+| success/false
 | si la petició s'ha resolt OK (gravar missatge)
 |-
 | missatge
