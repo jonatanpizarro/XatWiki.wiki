@@ -1,0 +1,47 @@
+== Enviar un missatge ===
+{| border="1" class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| POST http://exemple.com/api/xat
+|-
+!colspan="3"| REQUEST (entrada JSON)
+|-
+! atribut
+! valor (exemple)
+! comentari
+|-
+| canal
+| string
+| canal de xat al què volem enviar el missatge
+|-
+| nick
+| string
+| nom del remitent
+|-
+| missatge
+| string
+| cos dels missatge a enviar
+|-
+!colspan="3"| RESPONSE (JSON)
+|-
+! atribut
+! valor
+! comentari
+|-
+| servei
+| "xat"
+| nom del servei que estem utilitzant (sempre serà "xat")
+|-
+| canal
+| string
+| canal de xat al què hem volgut enviar el missatge
+|-
+| status
+| true/false
+| si la petició s'ha resolt OK (gravar missatge)
+|-
+| missatge
+| text
+| missatge amb detalls de l'execució, per ex:<br> "ERROR: JSON incorrecte"<br>"missatge enregistrat correctament"
+|}
+
+<br>
+
